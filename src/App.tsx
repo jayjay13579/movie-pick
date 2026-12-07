@@ -7,7 +7,7 @@ import Header from "./components/Header";
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#2F4A63] text-white">
+    <div className="min-h-screen bg-[#FFF3E3] text-[#9FA0FF]">
       <Header />
       {/* 본문: 큰 화면(lg)에서는 3칸 그리드 */}
       <main className="mx-auto grid max-w-5xl gap-6 p-6 lg:grid-cols-3">
@@ -22,9 +22,9 @@ function App() {
         </div>
         {/* 오른쪽 1칸: 장바구니 */}
         <aside className="h-fit rounded-2xl bg-white p-5 shadow-sm">
-          <h2 className="text-lg font-bold">장바구니</h2>
+          <h2 className="text-lg font-bold">영화</h2>
           {/* 빈 장바구니 안내 */}
-          <p className="mt-2 text-stone-500">메뉴를 담아 보세요.</p>
+          <p className="mt-2 text-stone-500">.</p>
         </aside>
       </main>
     </div>
