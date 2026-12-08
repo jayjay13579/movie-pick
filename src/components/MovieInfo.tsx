@@ -52,7 +52,7 @@ export default function MoiveInfo({ movie, reviews }: Props) {
             <div className="text-sm">감독 {movie.director}</div>
             {/* 별점 */}
             <div>
-              <span className="text-md font-bold">{`⭐${avgRating.toFixed(1)}`}</span>{" "}
+              <span className="text-md font-bold">{`⭐${avgRating.toFixed(1)} `}</span>
               <span className="text-xs">
                 / 5 (리뷰 {mainMovieReview.length}개)
               </span>
