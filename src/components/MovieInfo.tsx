@@ -3,11 +3,17 @@
 import type { Movie } from "../types";
 import { mainMovieReview } from "../data/movies";
 
+import type { Review } from "../types";
+
 type Props = {
   movie: Movie;
+  reviews: Review[];
 };
 
-export default function MoiveInfo({ movie }: Props) {
+export default function MoiveInfo({ movie, reviews }: Props) {
+  const avgRating =
+    reviews.reduce((total, review) => total + review.rating, 0) /
+    reviews.length;
   return (
     <section className="mx-5 my-3">
       {/* // 줄거리 제외 나머지 윗부분 섹션 */}
@@ -16,7 +22,7 @@ export default function MoiveInfo({ movie }: Props) {
         <article className="flex">
           {/* (왼) 포스터 // (오) [관람 등급 + 상영 상태] ++ [영화 제목] ++ [[연도, 장르, 러닝타임] + [감독] + [리뷰별점]]  */}
           {/* (왼쪽 섹선) 포스터 */}
-          <section className="w-50">
+          <section className="w-60">
             <img
               src={movie.poster}
               alt="영화 포스터"
@@ -46,7 +52,7 @@ export default function MoiveInfo({ movie }: Props) {
             <div className="text-sm">감독 {movie.director}</div>
             {/* 별점 */}
             <div>
-              ⭐ <span className="text-md font-bold">4.0</span>{" "}
+              <span className="text-md font-bold">{`⭐${avgRating.toFixed(1)}`}</span>{" "}
               <span className="text-xs">
                 / 5 (리뷰 {mainMovieReview.length}개)
               </span>

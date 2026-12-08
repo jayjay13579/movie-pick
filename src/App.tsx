@@ -18,7 +18,7 @@ function App() {
       <main className="mx-auto max-w-5xl p-6">
         {/* 영화 정보 */}
         <section id="info">
-          <MoiveInfo movie={movies[0]} />
+          <MoiveInfo movie={movies[0]} reviews={mainMovieReview} />
         </section>
         {/* 캐스트 */}
         <section id="cast">
