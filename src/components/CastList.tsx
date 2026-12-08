@@ -1,0 +1,30 @@
+// 출연진 컴포넌트
+
+import type { CastMember } from "../types";
+
+// 이 컴포넌트가 받는 props 정의
+type Props = {
+  // 메뉴 정보
+  casts: CastMember[];
+};
+
+export default function CastList({ casts }: Props) {
+  return (
+    <section className="flex-col mx-5 my-3">
+      <div className="mt-5 px-4">
+        <h2 className="font-bold">출연진</h2>
+      </div>
+      <div className="flex">
+        {casts.map((cast) => (
+          <article
+            key={cast.name}
+            className="flex flex-col gap-5 flex-1 rounded-2xl bg-[#96b9c7] text-white my-3 ml-3 p-4"
+          >
+            <div className="font-bold text-sm">{cast.name}</div>
+            <div className="text-xs">{cast.role}</div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

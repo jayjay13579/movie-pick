@@ -8,16 +8,19 @@ export default function Header() {
       </div>
       {/* 카테고리 클릭 */}
       <nav className="text-[#FFF3E3]">
-        {/*  */}
+        {/* nav */}
         <ul className="flex divide-x text-sm">
           <li className="flex px-3 h-4 items-center">
-            <a href="">영화 정보</a>
+            <a href="#info">영화 정보</a>
           </li>
           <li className="flex px-3 h-4 items-center">
-            <a href="">출연진</a>
+            <a href="#cast">출연진</a>
           </li>
           <li className="flex px-3 h-4 items-center">
-            <a href="">리뷰</a>
+            <a href="#review">리뷰</a>
+          </li>
+          <li className="flex px-3 h-4 items-center">
+            <a href="#recmd">추천 영화</a>
           </li>
         </ul>
       </nav>

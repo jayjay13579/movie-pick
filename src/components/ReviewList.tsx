@@ -1,0 +1,32 @@
+import type { Review } from "../types";
+
+type Props = {
+  reviews: Review[];
+};
+
+export default function ReviewList({ reviews }: Props) {
+  return (
+    <section className="flex-col mx-5 my-3">
+      {/* 관객리뷰 제목 */}
+      <div className="mt-5 px-4">
+        <h2 className="font-bold">관객리뷰</h2>
+      </div>
+      {/* 리뷰 카드 3개 */}
+      <div className="flex">
+        {reviews.map((review) => (
+          <article
+            key={review.name}
+            className="flex flex-col gap-0.5 flex-1 rounded-2xl bg-white text-gray-500 my-3 ml-3 p-4"
+          >
+            <div className="text-xs pb-1">
+              {"★".repeat(review.rating)}
+              {"☆".repeat(5 - review.rating)}
+            </div>
+            <div className="text-sm p-1.5">{review.comment}</div>
+            <div className="text-xs pt-1 mt-auto">{review.name}</div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

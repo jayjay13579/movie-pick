@@ -2,6 +2,12 @@ import type { Movie } from "../types";
 import type { CastMember } from "../types";
 import type { Review } from "../types";
 
+// 포스터 경로 가져오기
+import eeallposter from "../data/images/eeall.jpg";
+import lalalandposter from "../data/images/lalaland.jpg";
+import whitechicksposter from "../data/images/whitechicks.jpg";
+import walterMittyPoster from "../data/images/waltermitty.jpg";
+
 export const movies: Movie[] = [
   {
     title: "월터의 상상은 현실이 된다",
@@ -12,6 +18,7 @@ export const movies: Movie[] = [
     genre: "드라마",
     age: "12세",
     status: "상영 종료",
+    poster: walterMittyPoster,
   },
   {
     title: "화이트 칙스",
@@ -22,6 +29,7 @@ export const movies: Movie[] = [
     genre: "코미디",
     age: "15세",
     status: "상영 예정",
+    poster: whitechicksposter,
   },
   {
     title: "에브리씽 에브리웨어 올 앳 원스",
@@ -32,6 +40,7 @@ export const movies: Movie[] = [
     genre: "SF",
     age: "15세",
     status: "상영중",
+    poster: eeallposter,
   },
   {
     title: "라라랜드",
@@ -42,6 +51,7 @@ export const movies: Movie[] = [
     genre: "로맨스",
     age: "12세",
     status: "상영 종료",
+    poster: lalalandposter,
   },
 ];
 
@@ -64,16 +74,16 @@ export const mainMovieReview: Review[] = [
   {
     name: "박평식",
     comment: "월터의 상상이 아름다운 풍경으로 펼쳐진다.",
-    rating: 6,
+    rating: 4,
   },
   {
     name: "이현경",
     comment: "필름 사진에서 느껴지는 뛰어난 색감이 돋보인다.",
-    rating: 7,
+    rating: 3,
   },
   {
     name: "이용철",
     comment: "오래도록 다시 보고 싶은 영화다.",
-    rating: 8,
+    rating: 5,
   },
 ];

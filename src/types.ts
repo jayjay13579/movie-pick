@@ -20,6 +20,7 @@ export type Movie = {
   genre: Genre; // 장르
   age: AgeRating; // 관람 등급
   status: ShowStatus; // 상영 상태
+  poster: string; // 포스터
 };
 
 export type CastMember = {
